@@ -1,0 +1,46 @@
+.profile-title{
+   display: block; 
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+#root{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;   
+  object-fit: cover;    
+  margin-bottom: 12px;
+}
+
+.profile-card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 250px;
+}
+
+.description{
+  color :gray;
+}
+
+.Profile-Cards{
+   display: flex;
+  flex-direction: row;
+}
+data{
+  display: none;
+}
+
+.Credits{
+   text-align: center;
+}
